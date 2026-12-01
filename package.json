@@ -21,7 +21,7 @@
     "lf": "npm run lint && npm run format"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.1.5",
+    "@astrojs/cloudflare": "^14.4.9",
     "@astrojs/mdx": "^7.0.4",
     "@astrojs/sitemap": "^3.7.3",
     "@astrojs/vue": "^7.0.1",
